@@ -1,20 +1,20 @@
 {
-  "name": "dask_image",
-  "package": "dask-image",
-  "version": "1.0.0",
-  "title": "مكتبة dask_image — مكتبة dask_image للغة APL للغة APL",
-  "description": "مكتبة dask_image للغة APL. كلمات عربية للغة APL تلف حزمة dask_image.",
-  "entry": "dask_image_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dask-image"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dask_image"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dask_image"
+ "name": "dask_image",
+ "package": "dask-image",
+ "version": "1.0.0",
+ "title": "مكتبة dask_image للغة APL",
+ "description": "مكتبة dask_image للغة APL. كلمات عربية للغة APL تلف حزمة dask_image.",
+ "entry": "dask_image_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dask-image"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dask_image"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dask_image"
 }
